@@ -1,2 +1,7 @@
-# cohort-analysis-retention
-Customer cohort analysis using SQL, PostgreSQL and Google Sheets. Educational Data Analytics project.
+
+## Project Results
+
+### Cohort Retention Analysis
+
+![Cohort Retention](Cohort_Retention.png)
+
