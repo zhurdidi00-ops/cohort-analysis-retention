@@ -28,5 +28,5 @@ Project Objectives
 ### Cohort Retention Analysis
 ![Cohort Retention](Cohort_Retention.png)
 
-### Cohort Sheets Analysis
+### Google Sheets Analysis
 [View Google Sheets Analysis](https://docs.google.com/spreadsheets/d/1CUCGjThzqJHFa6Fnd5W0wQ7E_9GfjFVn4EQ5kAPueKw/edit?usp=sharing)
